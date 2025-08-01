@@ -32,7 +32,7 @@ void path() {
     } 
 
     // 0-2 1-2 pair
-    if ((sum + 1) % targetSum != 0) {
+    if ((sum + 1) != targetSum) {
         cout << -1 << endl;
         return;
     }
