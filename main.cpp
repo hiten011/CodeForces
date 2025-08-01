@@ -4,7 +4,7 @@ using namespace std;
 void print(auto &paths) {
     int n = paths.size();
     for (int i = 0; i < n; i++) {
-        cout << paths[i];
+        cout << paths[i] << " ";
     }
     cout << endl;
 }
