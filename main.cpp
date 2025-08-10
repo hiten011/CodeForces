@@ -31,11 +31,8 @@ void path() {
         return;
     } 
 
-    // 0-2 1-2 pair
-    if ((sum + 1) != targetSum) {
-        cout << -1 << endl;
-        return;
-    }
+    // 0-2-2-1 pair
+    int tempSum = targetSum - sum;
 
     vector<int> freq(3, 0);
     for (auto i : paths) {
